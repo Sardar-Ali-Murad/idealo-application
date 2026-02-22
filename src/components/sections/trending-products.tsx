@@ -66,7 +66,7 @@ return (
                     />
                   </div>
                 </div>
-                <p className="text-[14px] leading-[1.4] text-center text-[#212121] group-hover/item:text-[#0066C0] transition-colors line-clamp-2">
+                <p className="text-[14px] leading-[1.4] text-center text-[#212121] group-hover/item:text-[var(--color-link)] transition-colors line-clamp-2">
                   {item.title}
                 </p>
               </div>
