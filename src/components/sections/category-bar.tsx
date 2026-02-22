@@ -24,7 +24,7 @@ import {
  */
 const CategoryBar: React.FC = () => {
   const categories = [
-    { title: "Deals", icon: <Percent size={24} className="text-[#F48221]" />, href: "https://www.idealo.de/preisvergleich/deals", isDeals: true },
+    { title: "Deals", icon: <Percent size={24} className="text-[#F17720]" />, href: "https://www.idealo.de/preisvergleich/deals", isDeals: true },
     { title: "Elektroartikel", icon: <Smartphone size={24} />, href: "https://www.idealo.de/preisvergleich/SubProductCategory/30311.html" },
     { title: "Sport & Outdoor", icon: <Dumbbell size={24} />, href: "https://www.idealo.de/preisvergleich/SubProductCategory/3626.html" },
     { title: "Baby & Kind", icon: <Baby size={24} />, href: "https://www.idealo.de/preisvergleich/SubProductCategory/4033.html" },
