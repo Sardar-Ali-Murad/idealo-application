@@ -5,7 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-background: #F8F9FA;
+  /* idealo-like base surfaces */
+  --color-background: #F6F6F6;
   --color-foreground: #212121;
 
   --color-card: #FFFFFF;
@@ -14,16 +15,17 @@
   --color-popover: #FFFFFF;
   --color-popover-foreground: #212121;
 
-  --color-primary: #354757;
+  /* idealo-ish brand */
+  --color-primary: #20263E;
   --color-primary-foreground: #FFFFFF;
 
-  --color-secondary: #F48221;
+  --color-secondary: #F17720;
   --color-secondary-foreground: #FFFFFF;
 
   --color-muted: #F1F3F5;
   --color-muted-foreground: #666666;
 
-  --color-accent: #0066C0;
+  --color-accent: #0474BA;
   --color-accent-foreground: #FFFFFF;
 
   --color-destructive: #D32F2F;
@@ -31,34 +33,34 @@
 
   --color-border: #E0E0E0;
   --color-input: #FFFFFF;
-  --color-ring: #0066C0;
+  --color-ring: #0474BA;
 
-  --color-chart-1: #F48221;
+  --color-chart-1: #F17720;
   --color-chart-2: #2E7D32;
-  --color-chart-3: #354757;
-  --color-chart-4: #0066C0;
+  --color-chart-3: #20263E;
+  --color-chart-4: #0474BA;
   --color-chart-5: #666666;
 
   --color-sidebar: #FFFFFF;
-  --color-sidebar-foreground: #354757;
-  --color-sidebar-primary: #354757;
+  --color-sidebar-foreground: #20263E;
+  --color-sidebar-primary: #20263E;
   --color-sidebar-primary-foreground: #FFFFFF;
-  --color-sidebar-accent: #F8F9FA;
-  --color-sidebar-accent-foreground: #354757;
+  --color-sidebar-accent: #F6F6F6;
+  --color-sidebar-accent-foreground: #20263E;
   --color-sidebar-border: #E0E0E0;
-  --color-sidebar-ring: #0066C0;
+  --color-sidebar-ring: #0474BA;
 
-  --color-brand-orange: #F48221;
-  --color-brand-blue: #354757;
+  --color-brand-orange: #F17720;
+  --color-brand-blue: #0474BA;
   --color-status-green: #2E7D32;
-  --color-link: #0066C0;
+  --color-link: #0474BA;
 
   --font-sans: "Roboto", "Arial", sans-serif;
   --font-display: "Roboto", "Arial", sans-serif;
 
   --radius-lg: 4px;
-  --radius-md: 2px;
-  --radius-sm: 1px;
+  --radius-md: 3px;
+  --radius-sm: 2px;
 
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
