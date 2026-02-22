@@ -106,7 +106,7 @@ export default function FlightsDeals() {
           {flightDeals.map((deal, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-[4px] overflow-hidden shadow-card border border-[#E0E0E0] flex flex-col cursor-pointer transition-transform hover:translate-y-[-2px]"
+              className="card-idealo overflow-hidden flex flex-col cursor-pointer transition-transform hover:translate-y-[-2px]"
             >
               <div className="relative h-[80px] w-full">
                 <img
