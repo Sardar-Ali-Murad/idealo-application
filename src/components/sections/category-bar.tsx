@@ -65,7 +65,7 @@ const CategoryBar: React.FC = () => {
                   <div className={`mb-1 transition-colors ${cat.isDeals ? 'text-[#F17720]' : 'text-[#20263E] group-hover/item:text-[var(--color-link)]'}`}>
                     {cat.icon}
                   </div>
-                  <span className="text-[12px] font-normal leading-tight text-[#212121] group-hover/item:text-[#0066C0] text-center whitespace-nowrap">
+                  <span className="text-[12px] font-normal leading-tight text-[#212121] group-hover/item:text-[var(--color-link)] text-center whitespace-nowrap">
                     {cat.title}
                   </span>
                 </div>
