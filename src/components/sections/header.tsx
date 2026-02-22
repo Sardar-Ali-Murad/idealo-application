@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { Search, Heart, Bell, User, Menu, Leaf, X } from "lucide-react";
 
 const Header = () => {
