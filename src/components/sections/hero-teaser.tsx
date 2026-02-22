@@ -64,7 +64,7 @@ return (
                 {products.map((product) => (
                   <div 
                     key={product.id} 
-                    className="bg-white border border-[#E0E0E0] rounded-sm p-3 flex flex-col h-full shadow-[0_1px_3px_rgba(0,0,0,0.12)] transition-shadow hover:shadow-md relative"
+                    className="card-idealo p-3 flex flex-col h-full transition-shadow hover:shadow-md relative"
                   >
                     <button className="absolute top-2 right-2 text-[#666666] hover:text-red-500 transition-colors z-10">
                       <Heart size={20} strokeWidth={1.5} />
