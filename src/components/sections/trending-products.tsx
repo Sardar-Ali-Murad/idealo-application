@@ -55,7 +55,7 @@ return (
                 key={item.id} 
                 className="flex-shrink-0 w-[140px] md:w-[160px] cursor-pointer group/item"
               >
-                <div className="relative w-full aspect-square mb-2 bg-[#F8F9FA] rounded-[4px] border border-[#E0E0E0] p-4 flex items-center justify-center transition-shadow hover:shadow-card">
+                <div className="relative w-full aspect-square mb-2 bg-[var(--background)] rounded-[4px] border border-[#E0E0E0] p-4 flex items-center justify-center transition-shadow hover:shadow-card">
                   <div className="w-full h-full relative">
                     <Image
                       src={item.image}
