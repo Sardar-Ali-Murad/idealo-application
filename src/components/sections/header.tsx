@@ -26,9 +26,9 @@ const Header = () => {
       <div className="mx-auto flex h-[32px] max-w-[1280px] items-center justify-between px-[12px]">
         <ul className="flex h-full list-none items-center p-0 m-0" role="menu">
           <li className="h-full" role="none">
-            <span className="flex h-full items-center px-[12px] text-[13px] font-medium text-white bg-[#4d5e6d] cursor-pointer">
-              Shopping
-            </span>
+<span className="flex h-full items-center px-[12px] text-[13px] font-medium text-white bg-white/10 cursor-pointer">
+                Shopping
+              </span>
           </li>
           <li className="relative h-full before:absolute before:left-0 before:top-1/4 before:h-1/2 before:w-[1px] before:bg-[#ffffff33]" role="none">
             <a
