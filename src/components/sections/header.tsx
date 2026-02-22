@@ -21,7 +21,7 @@ const Header = () => {
   ];
 
   return (
-    <header className="w-full bg-[#354757] text-white">
+    <header className="w-full bg-[#20263E] text-white">
       {/* Top Vertical Bar */}
       <div className="mx-auto flex h-[32px] max-w-[1280px] items-center justify-between px-[12px]">
         <ul className="flex h-full list-none items-center p-0 m-0" role="menu">
