@@ -114,7 +114,7 @@ export default function FlightsDeals() {
                   alt={deal.to}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute top-0 left-0 bg-[#F48221] text-white text-[10px] font-bold px-1 py-0.5 m-1 rounded-sm">
+                <div className="absolute top-0 left-0 bg-[#F17720] text-white text-[10px] font-bold px-1 py-0.5 m-1 rounded-[3px]">
                   {deal.discount}
                 </div>
                 <div className="absolute bottom-1 left-2 text-white text-[11px] font-medium drop-shadow-md">
