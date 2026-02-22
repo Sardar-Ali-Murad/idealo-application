@@ -87,7 +87,7 @@ const flightLinks = [
 
 export default function FlightsDeals() {
   return (
-    <section className="bg-[#F8F9FA] py-8">
+    <section className="bg-[var(--background)] home-band">
       <div className="container px-[12px] mx-auto max-w-[1280px]">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-5 gap-4">
