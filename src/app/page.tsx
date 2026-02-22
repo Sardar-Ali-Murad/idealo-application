@@ -12,7 +12,7 @@ import MobileBottomNav from "@/components/sections/mobile-bottom-nav";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#F8F9FA]">
+    <div className="min-h-screen bg-[var(--background)]">
       {/* Sticky header */}
       <div className="sticky top-0 z-40 w-full shadow-sm">
         <Header />
