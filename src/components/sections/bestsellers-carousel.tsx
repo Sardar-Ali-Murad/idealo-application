@@ -82,7 +82,7 @@ return (
                 className="flex-none w-[170px] sm:w-[210px] card-idealo relative flex flex-col p-3 snap-start"
               >
                 {/* Wishlist Icon */}
-                <button className="absolute top-2 right-2 z-10 p-1 text-[#0066C0] hover:text-[#004e92] transition-colors">
+                <button className="absolute top-2 right-2 z-10 p-1 text-[var(--color-link)] hover:text-[var(--color-link)]/80 transition-colors">
                   <Heart className="w-5 h-5" />
                 </button>
 
