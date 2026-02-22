@@ -94,7 +94,7 @@ export default function FlightsDeals() {
           <h2 className="text-[20px] font-bold text-[#000000] m-0">Günstiger reisen mit idealo</h2>
           <a
             href="https://flug.idealo.de/"
-            className="flex items-center gap-1 text-[13px] font-medium text-[#0066C0] border border-[#DEE2E6] px-3 py-1.5 rounded-[4px] bg-white hover:bg-gray-50 transition-colors"
+            className="flex items-center gap-1 text-[13px] font-medium text-[var(--color-link)] border border-[#DEE2E6] px-3 py-1.5 rounded-[4px] bg-white hover:bg-gray-50 transition-colors"
           >
             Zu den Last Minute Flug-Deals
             <Plane size={14} className="rotate-45" />
