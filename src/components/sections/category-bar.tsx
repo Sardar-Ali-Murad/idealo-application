@@ -77,7 +77,7 @@ const CategoryBar: React.FC = () => {
             className="absolute right-0 z-10 p-1 bg-white rounded-full shadow-md invisible group-hover:visible border border-[#E0E0E0] hidden md:flex items-center justify-center translate-x-[50%]"
             aria-label="vor"
           >
-            <ChevronRight size={20} className="text-[#354757]" />
+            <ChevronRight size={20} className="text-[#20263E]" />
           </button>
         </div>
       </div>
