@@ -40,9 +40,9 @@ const trendingItems = [
 ];
 
 const TrendingProducts = () => {
-  return (
-    <section className="py-8 bg-white overflow-hidden">
-      <div className="container px-3 md:px-0">
+return (
+      <section className="home-band bg-white overflow-hidden">
+        <div className="container px-3 md:px-0">
         <h2 className="text-[20px] font-bold text-[#212121] mb-4">
           Aktuell im Trend
         </h2>
