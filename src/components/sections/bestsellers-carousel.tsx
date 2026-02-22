@@ -79,7 +79,7 @@ return (
             {PRODUCTS.map((product) => (
               <div 
                 key={product.id}
-                className="flex-none w-[170px] sm:w-[210px] bg-white rounded-[4px] border border-[#E0E0E0] shadow-card relative flex flex-col p-3 snap-start"
+                className="flex-none w-[170px] sm:w-[210px] card-idealo relative flex flex-col p-3 snap-start"
               >
                 {/* Wishlist Icon */}
                 <button className="absolute top-2 right-2 z-10 p-1 text-[#0066C0] hover:text-[#004e92] transition-colors">
