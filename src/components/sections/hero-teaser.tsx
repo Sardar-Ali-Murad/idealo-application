@@ -46,10 +46,10 @@ const HeroTeaser = () => {
     }
   ];
 
-  return (
-    <section className="bg-[#F8F9FA] py-8 px-3 lg:px-0">
-      <div className="container max-w-[1280px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+return (
+      <section className="bg-[var(--background)] home-band px-3 lg:px-0">
+        <div className="container max-w-[1280px] mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
           
           {/* Main Content Area (Products Carousel/Grid) */}
           <div className="lg:col-span-7 order-2 lg:order-1">
