@@ -59,7 +59,7 @@ return (
                   <a 
                     key={idx} 
                     href={cat.link}
-                    className="flex items-center justify-between bg-white border border-[#E0E0E0] rounded-[4px] p-3 shadow-card hover:no-underline transition-shadow"
+                    className="flex items-center justify-between card-idealo p-3 hover:no-underline transition-shadow"
                   >
                     <span className="text-[14px] font-product-name text-[#212121] truncate pr-2">{cat.title}</span>
                     <div className="w-[60px] h-[60px] relative flex-shrink-0">
