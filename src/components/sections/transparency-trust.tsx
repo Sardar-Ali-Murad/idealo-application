@@ -92,7 +92,7 @@ const TransparencyTrust = () => {
             </div>
             <a 
               href="#" 
-              className="text-[14px] text-[#0066C0] font-medium hover:underline mt-[8px] flex items-center gap-[4px]"
+              className="text-[14px] text-[var(--color-link)] font-medium hover:underline mt-[8px] flex items-center gap-[4px]"
             >
               Mehr Infos
             </a>
