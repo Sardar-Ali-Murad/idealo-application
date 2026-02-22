@@ -112,7 +112,7 @@ return (
                   {/* Bestseller Badge */}
                   {product.isBestseller && (
                     <div className="flex items-baseline gap-1 mb-1">
-                      <span className="bg-[#0066C0] text-white text-[10px] font-bold uppercase px-1 leading-tight rounded-[1px]">
+                      <span className="bg-[var(--color-link)] text-white text-[10px] font-bold uppercase px-1 leading-tight rounded-[2px]">
                         Bestseller
                       </span>
                       <span className="text-[#666666] text-[10px] truncate max-w-[90px]">
