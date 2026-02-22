@@ -138,7 +138,7 @@ export default function FlightsDeals() {
                     <span className="text-[11px] text-[#666666] line-through">
                       ab {deal.oldPrice}
                     </span>
-                    <span className="text-[16px] font-bold text-[#F48221]">
+                    <span className="text-[16px] font-bold text-[#F17720]">
                       ab {deal.currentPrice}
                     </span>
                   </div>
