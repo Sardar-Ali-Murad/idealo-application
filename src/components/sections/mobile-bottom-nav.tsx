@@ -13,25 +13,25 @@ const MobileBottomNav = () => {
         <Home size={22} />
         <span className="text-[10px] font-medium">Start</span>
       </a>
-      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors">
+      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[var(--color-link)] transition-colors">
         <Search size={22} />
         <span className="text-[10px] font-medium">Suche</span>
       </button>
       <a
         href="/wishlist"
-        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors"
+        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[var(--color-link)] transition-colors"
       >
         <Heart size={22} />
         <span className="text-[10px] font-medium">Merkzettel</span>
       </a>
       <a
         href="/pricealerts"
-        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors"
+        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[var(--color-link)] transition-colors"
       >
         <Bell size={22} />
         <span className="text-[10px] font-medium">Preiswecker</span>
       </a>
-      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors">
+      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[var(--color-link)] transition-colors">
         <User size={22} />
         <span className="text-[10px] font-medium">Konto</span>
       </button>
