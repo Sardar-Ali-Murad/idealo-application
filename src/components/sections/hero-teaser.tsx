@@ -88,7 +88,7 @@ return (
                     <div className="flex-grow">
                       <div className="flex flex-wrap gap-1 mb-1">
                         {product.tags.map((tag, idx) => (
-                          <span key={idx} className="bg-[#EBF5FB] text-[#0066C0] text-[10px] font-bold uppercase py-0.5 px-1 rounded-sm">
+                          <span key={idx} className="bg-[#EBF5FB] text-[var(--color-link)] text-[10px] font-bold uppercase py-0.5 px-1 rounded-[3px]">
                             {tag}
                           </span>
                         ))}
