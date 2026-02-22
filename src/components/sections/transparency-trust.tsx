@@ -47,7 +47,7 @@ const TransparencyTrust = () => {
               Ausgezeichnet
             </h3>
             <p className="text-[14px] leading-[1.6] text-[#666666] max-w-[360px]">
-              Wir sind gut in dem, was wir tun, und gewinnen ständig Preise für unsere Zuverlässigkeit und unseren Service. Außerdem hat uns der TÜV Saarland als ersten Preisvergleich mit dem Siegel "geprüftes Vergleichsportal" für Transparenz, Aktualität, Datenschutz und Qualität ausgezeichnet (06/2024). Wir freuen uns sehr, dass der TÜV unsere Arbeit als Preisvergleich zertifiziert hat. Das ändert nichts daran, dass rund 700 Mitarbeitende aus fast 60 Nationen täglich daran arbeiten, dir ein einfaches, sorgenfreies und sicheres Einkaufen zu ermöglichen und idealo ständig zu verbessern.
+              Wir sind gut in dem, was wir tun, und gewinnen ständig Preise für unsere Zuverlässigkeit und unseren Service. Außerdem hat uns der TÜV Saarland als ersten Preisvergleich mit dem Siegel &quot;geprüftes Vergleichsportal&quot; für Transparenz, Aktualität, Datenschutz und Qualität ausgezeichnet (06/2024). Wir freuen uns sehr, dass der TÜV unsere Arbeit als Preisvergleich zertifiziert hat. Das ändert nichts daran, dass rund 700 Mitarbeitende aus fast 60 Nationen täglich daran arbeiten, dir ein einfaches, sorgenfreies und sicheres Einkaufen zu ermöglichen und idealo ständig zu verbessern.
             </p>
           </div>
         </div>
