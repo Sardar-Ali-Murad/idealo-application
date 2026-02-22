@@ -162,7 +162,7 @@ export default function FlightsDeals() {
               className="flex justify-between items-center py-2 px-3 bg-[#F1F3F5] rounded-[4px] border border-transparent hover:border-[#CED4DA] transition-colors group"
             >
               <div className="flex items-center gap-2">
-                <Plane size={14} className="text-[#666666] rotate-45 group-hover:text-[#0066C0]" />
+                <Plane size={14} className="text-[#666666] rotate-45 group-hover:text-[var(--color-link)]" />
                 <span className="text-[13px] text-[#212121] font-medium">{link.name}</span>
               </div>
               <div className="flex items-center gap-1">
