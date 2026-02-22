@@ -1,0 +1,42 @@
+"use client";
+
+import React from "react";
+import { Home, Search, Heart, Bell, User } from "lucide-react";
+
+const MobileBottomNav = () => {
+  return (
+    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-[#E0E0E0] flex md:hidden">
+      <a
+        href="/"
+        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#354757] hover:text-[#0066C0] transition-colors"
+      >
+        <Home size={22} />
+        <span className="text-[10px] font-medium">Start</span>
+      </a>
+      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors">
+        <Search size={22} />
+        <span className="text-[10px] font-medium">Suche</span>
+      </button>
+      <a
+        href="/wishlist"
+        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors"
+      >
+        <Heart size={22} />
+        <span className="text-[10px] font-medium">Merkzettel</span>
+      </a>
+      <a
+        href="/pricealerts"
+        className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors"
+      >
+        <Bell size={22} />
+        <span className="text-[10px] font-medium">Preiswecker</span>
+      </a>
+      <button className="flex flex-col items-center justify-center flex-1 py-2 gap-0.5 text-[#666666] hover:text-[#0066C0] transition-colors">
+        <User size={22} />
+        <span className="text-[10px] font-medium">Konto</span>
+      </button>
+    </nav>
+  );
+};
+
+export default MobileBottomNav;
