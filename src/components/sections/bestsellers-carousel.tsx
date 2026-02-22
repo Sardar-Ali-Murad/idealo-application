@@ -131,7 +131,7 @@ return (
                   {/* Rating/Note Row */}
                   <div className="mt-auto flex flex-wrap items-center gap-2 mb-2">
                     {product.note && (
-                      <span className="bg-[#f2f8fc] text-[#0066C0] text-[10px] font-medium px-1.5 py-0.5 rounded-[2px] whitespace-nowrap">
+                      <span className="bg-[#EBF5FB] text-[var(--color-link)] text-[10px] font-medium px-1.5 py-0.5 rounded-[3px] whitespace-nowrap">
                         {product.note}
                       </span>
                     )}
