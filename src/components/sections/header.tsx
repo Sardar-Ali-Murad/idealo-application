@@ -104,7 +104,7 @@ const Header = () => {
                   )}
                   <button
                     type="submit"
-                    className="p-2 text-[#354757]"
+                    className="p-2 text-[#20263E]"
                     aria-label="Suche starten"
                   >
                     <Search size={24} />
