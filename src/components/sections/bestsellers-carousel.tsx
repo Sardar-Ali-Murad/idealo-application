@@ -67,9 +67,9 @@ const PRODUCTS: Product[] = [
 ];
 
 const BestsellersCarousel: React.FC = () => {
-  return (
-    <section className="bg-[#F8F9FA] py-8">
-      <div className="container mx-auto px-3 max-w-[1280px]">
+return (
+      <section className="bg-[var(--background)] home-band">
+        <div className="container mx-auto px-3 max-w-[1280px]">
         <h2 className="text-[20px] font-bold text-[#000000] mb-4 leading-[1.25]">
           Entdecke die Bestseller
         </h2>
