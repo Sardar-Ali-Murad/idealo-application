@@ -62,7 +62,7 @@ const CategoryBar: React.FC = () => {
                 className="flex flex-col items-center justify-center min-w-max group/item cursor-pointer no-underline"
               >
                 <div className="flex flex-col items-center">
-                  <div className={`mb-1 transition-colors ${cat.isDeals ? 'text-[#F48221]' : 'text-[#354757] group-hover/item:text-[#0066C0]'}`}>
+                  <div className={`mb-1 transition-colors ${cat.isDeals ? 'text-[#F17720]' : 'text-[#20263E] group-hover/item:text-[var(--color-link)]'}`}>
                     {cat.icon}
                   </div>
                   <span className="text-[12px] font-normal leading-tight text-[#212121] group-hover/item:text-[#0066C0] text-center whitespace-nowrap">
