@@ -97,7 +97,7 @@ return (
                         </span>
                       </div>
                       
-                      <h3 className="text-[14px] leading-[1.4] font-normal text-[#212121] line-clamp-2 hover:text-[#0066C0] cursor-pointer mb-2">
+                      <h3 className="text-[14px] leading-[1.4] font-normal text-[#212121] line-clamp-2 hover:text-[var(--color-link)] cursor-pointer mb-2">
                         {product.title}
                       </h3>
 
