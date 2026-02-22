@@ -83,7 +83,7 @@ return (
                 {products.map((prod, idx) => (
                   <div 
                     key={idx} 
-                    className="bg-white border border-[#E0E0E0] rounded-[4px] p-3 shadow-card flex flex-col relative group"
+                    className="card-idealo p-3 flex flex-col relative group"
                   >
                     <button 
                       className="absolute top-2 right-2 z-10 p-1 text-[#666666] hover:text-[#212121]"
