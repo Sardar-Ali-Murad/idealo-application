@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check, Info, Award, Tag, Zap } from 'lucide-react';
+import { Check, Award, Tag } from 'lucide-react';
 
 const TransparencyTrust = () => {
   return (
