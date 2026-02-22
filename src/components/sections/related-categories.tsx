@@ -134,7 +134,7 @@ return (
                   className="object-cover"
                 />
               <div className="absolute inset-0 bg-black/10 flex flex-col justify-end p-8">
-                <div className="bg-[#0066C0] text-white inline-block px-4 py-2 text-[24px] font-bold transform -rotate-2 w-fit mb-4">
+                <div className="bg-[var(--color-link)] text-white inline-block px-4 py-2 text-[24px] font-bold transform -rotate-2 w-fit mb-4">
                   AB AUF DIE PISTE!
                 </div>
               </div>
