@@ -182,35 +182,35 @@
     font-family: inherit;
   }
 
-  .container {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 12px;
-    padding-right: 12px;
-    max-width: 1280px;
-  }
+    .container {
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 12px;
+      padding-right: 12px;
+      max-width: 1280px;
+    }
 
-  /* idealo-like section rhythm helpers */
+    /* idealo-like section rhythm helpers */
     .home-band {
-      padding-block: 24px;
+      padding-block: 20px;
     }
 
     @media (min-width: 768px) {
       .home-band {
-        padding-block: 32px;
+        padding-block: 28px;
       }
     }
 
     @media (min-width: 1024px) {
       .home-band {
-        padding-block: 40px;
+        padding-block: 36px;
       }
     }
 
     @media (min-width: 1280px) {
       .home-band {
-        padding-block: 48px;
+        padding-block: 40px;
       }
     }
 
