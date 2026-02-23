@@ -73,12 +73,14 @@ const Header = () => {
               <Menu size={24} className="text-white" />
               <span className="text-[10px] font-semibold uppercase mt-1 hidden md:block">Kategorien</span>
             </button>
-            <a href="/" className="block">
-              <div className="flex items-baseline">
-                <span className="text-[32px] font-bold tracking-tighter leading-none">idealo</span>
-                <span className="w-2.5 h-2.5 bg-[#F17720] rounded-full ml-1 mb-1"></span>
-              </div>
-            </a>
+              <Link href="/" className="block">
+                <div className="flex items-baseline">
+                  <span className="text-[32px] font-bold tracking-tighter leading-none">
+                    idealo
+                  </span>
+                  <span className="w-2.5 h-2.5 bg-[#F17720] rounded-full ml-1 mb-1" />
+                </div>
+              </Link>
           </div>
 
           {/* Search Bar */}
