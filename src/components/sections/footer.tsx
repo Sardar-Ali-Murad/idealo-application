@@ -1,50 +1,65 @@
 import React from "react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const Footer = () => {
-  const columns = [
-    {
-      title: "idealo",
-      links: [
-        { label: "About us", href: "#" },
-        { label: "Sustainability", href: "#" },
-        { label: "Old appliance disposal", href: "#" },
-        { label: "Press", href: "#" },
-        { label: "Jobs", href: "#" },
-        { label: "Friends", href: "#" },
-      ],
-    },
+  const left = {
+    title: "idealo",
+    links: [
+      { label: "About us", href: "#" },
+      { label: "Sustainability", href: "#" },
+      { label: "Old appliance disposal", href: "#" },
+      { label: "Press", href: "#" },
+      { label: "Jobs", href: "#" },
+      { label: "Friends", href: "#" },
+    ],
+  };
+
+  const middle = [
     {
       title: "Travel",
-      links: [{ label: "Flight Price Comparison", href: "https://flug.idealo.de/" }],
+      links: [
+        {
+          label: "Flight Price Comparison",
+          href: "https://flug.idealo.de/",
+        },
+      ],
     },
     {
       title: "Customer Service",
       links: [{ label: "Help Topics", href: "#" }],
     },
-    {
-      title: "Business",
-      links: [
-        { label: "Retailers", href: "#" },
-        { label: "Service Providers", href: "#" },
-        { label: "Shop registration", href: "#" },
-        { label: "Affiliate Partner Program", href: "#" },
-        { label: "idealo Partner Magazine", href: "#" },
-      ],
-    },
-    {
-      title: "Follow us",
-      links: [
-        { label: "Newsletter", href: "https://www.idealo.de/newsletter" },
-        { label: "idealo Magazine", href: "https://www.idealo.de/magazin/" },
-        { label: "Facebook", href: "#" },
-        { label: "Instagram", href: "#" },
-      ],
-    },
   ];
 
+  const right = {
+    title: "Business",
+    links: [
+      { label: "Retailers", href: "#" },
+      { label: "Service Providers", href: "#" },
+      { label: "Shop registration", href: "#" },
+      { label: "Affiliate Partner Program", href: "#" },
+      { label: "idealo Partner Magazine", href: "#" },
+    ],
+  };
+
+  const follow = {
+    title: "Follow us",
+    links: [
+      { label: "Newsletter", href: "https://www.idealo.de/newsletter" },
+      { label: "idealo Magazine", href: "https://www.idealo.de/magazin/" },
+      { label: "Facebook", href: "#" },
+      { label: "Instagram", href: "#" },
+    ],
+  };
+
+  const mobileColumns = [left, ...middle, right, follow];
+
   return (
-    <footer className="w-full bg-[#20263E] text-white">
+    <footer className="w-full bg-[#0A3761] text-white">
       {/* CTA line (idealo-style) */}
       <div className="border-b border-white/10">
         <div className="container mx-auto max-w-[1280px] px-3 py-4">
