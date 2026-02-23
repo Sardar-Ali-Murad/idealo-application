@@ -175,11 +175,8 @@ return (
   );
 };
 
-export default HeroTeaser;import React from 'react';
-import Image from 'next/image';
-import { Heart, Star, ChevronLeft, ChevronRight } from 'lucide-react';
+  export default HeroTeaser;
 
-const HeroTeaser = () => {
   // Section Assets
   const pokemonBanner = "https://cdn.idealo.com/storage/teaser/de_DE/images/XL_NEWandXXL_NEW_544_2e6a52d3-b740-414c-bbd9-2c2799396ff6_pokemon-XL-XXL_1088x1064_max150kb.jpg";
   const airpodsImg = "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/c4edb08b-0b16-4a29-bec7-c89ea14040c9-idealo-de/assets/images/apple-airpods-pro-3-2.jpg";
