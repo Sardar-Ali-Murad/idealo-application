@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[var(--background)]">
       {/* Sticky header */}
-      <div className="sticky top-0 z-40 w-full shadow-sm">
+      <div className="sticky top-0 z-40 w-full">
         <Header />
         <CategoryBar />
       </div>
