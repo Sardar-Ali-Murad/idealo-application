@@ -46,8 +46,8 @@ const RelatedCategories = () => {
   ];
 
 return (
-      <section className="bg-[var(--background)] home-band">
-        <div className="container mx-auto px-3 max-w-[1280px]">
+        <section className="bg-[var(--background)] home-band">
+          <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           
           <div className="lg:col-span-12 xl:col-span-8">
