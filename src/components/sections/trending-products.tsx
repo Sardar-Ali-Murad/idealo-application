@@ -76,7 +76,7 @@ return (
           {/* Navigation Arrows (Visible on hover if needed for desktop) */}
           <div className="hidden md:block">
             <button 
-              className="absolute left-[-12px] top-[40%] translate-y-[-50%] w-8 h-8 bg-white border border-[#E0E0E0] rounded-full flex items-center justify-center shadow-md z-10 hover:bg-[#F1F3F5] transition-colors"
+                className="absolute left-2 top-[40%] translate-y-[-50%] w-8 h-8 bg-white border border-[#DEE2E6] rounded-full flex items-center justify-center shadow-md z-10 hover:bg-[#F1F3F5] transition-colors"
               aria-label="Previous"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

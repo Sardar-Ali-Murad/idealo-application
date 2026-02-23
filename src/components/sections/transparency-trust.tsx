@@ -3,8 +3,8 @@ import { Check, Award, Tag } from 'lucide-react';
 
 const TransparencyTrust = () => {
   return (
-      <section className="bg-white home-band border-t border-[#E0E0E0]">
-      <div className="container mx-auto px-[12px] max-w-[1280px]">
+        <section className="bg-white home-band border-t border-[#E0E0E0]">
+        <div className="container">
         {/* Header Title */}
         <h2 className="text-[20px] font-bold text-[#000000] text-center mb-[40px] leading-[1.25]">
           idealo – Die Nr. 1 im Preisvergleich

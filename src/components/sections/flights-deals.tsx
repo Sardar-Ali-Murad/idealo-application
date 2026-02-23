@@ -87,8 +87,8 @@ const flightLinks = [
 
 export default function FlightsDeals() {
   return (
-    <section className="bg-[var(--background)] home-band">
-      <div className="container px-[12px] mx-auto max-w-[1280px]">
+      <section className="bg-[var(--background)] home-band">
+        <div className="container">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-5 gap-4">
           <h2 className="text-[20px] font-bold text-[#000000] m-0">Günstiger reisen mit idealo</h2>

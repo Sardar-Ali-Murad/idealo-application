@@ -43,11 +43,11 @@ const CategoryBar: React.FC = () => {
       className="w-full bg-white border-b border-[#E0E0E0] py-3 overflow-hidden" 
       aria-label="Kategorieleiste"
     >
-      <div className="container mx-auto px-3 max-w-[1280px]">
-        <div className="relative group flex items-center">
+        <div className="container">
+          <div className="relative group flex items-center">
           {/* Navigation Arrows - Hidden if no overflow but styled as buttons for potential JS carousel */}
           <button 
-            className="absolute left-0 z-10 p-1 bg-white rounded-full shadow-md invisible group-hover:visible border border-[#E0E0E0] hidden md:flex items-center justify-center translate-x-[-50%]"
+              className="absolute left-2 z-10 p-1 bg-white rounded-full shadow-md invisible group-hover:visible border border-[#DEE2E6] hidden md:flex items-center justify-center"
             aria-label="zurück"
           >
             <ChevronLeft size={20} className="text-[#20263E]" />
@@ -74,7 +74,7 @@ const CategoryBar: React.FC = () => {
           </div>
 
           <button 
-            className="absolute right-0 z-10 p-1 bg-white rounded-full shadow-md invisible group-hover:visible border border-[#E0E0E0] hidden md:flex items-center justify-center translate-x-[50%]"
+              className="absolute right-2 z-10 p-1 bg-white rounded-full shadow-md invisible group-hover:visible border border-[#DEE2E6] hidden md:flex items-center justify-center"
             aria-label="vor"
           >
             <ChevronRight size={20} className="text-[#20263E]" />
