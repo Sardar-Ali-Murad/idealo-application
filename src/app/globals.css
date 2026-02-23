@@ -2,11 +2,11 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+  @custom-variant dark (&:is(.dark *));
 
   @theme {
     /* idealo-like base surfaces */
-    --color-background: #F3F5F7;
+    --color-background: #F1F3F5;
     --color-foreground: #2D2D2D;
 
     --color-card: #FFFFFF;
@@ -16,10 +16,10 @@
     --color-popover-foreground: #212121;
 
     /* idealo-ish brand */
-    --color-primary: #20263E;
+    --color-primary: #0A3761;
     --color-primary-foreground: #FFFFFF;
 
-    --color-secondary: #F17720;
+    --color-secondary: #FF6600;
     --color-secondary-foreground: #FFFFFF;
 
     --color-muted: #F1F3F5;
