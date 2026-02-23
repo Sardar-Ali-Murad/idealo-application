@@ -87,14 +87,14 @@ const flightLinks = [
 
 export default function FlightsDeals() {
   return (
-    <section className="bg-[#F8F9FA] py-8">
-      <div className="container px-[12px] mx-auto max-w-[1280px]">
+      <section className="bg-[var(--background)] home-band">
+        <div className="container">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-5 gap-4">
           <h2 className="text-[20px] font-bold text-[#000000] m-0">Günstiger reisen mit idealo</h2>
           <a
             href="https://flug.idealo.de/"
-            className="flex items-center gap-1 text-[13px] font-medium text-[#0066C0] border border-[#DEE2E6] px-3 py-1.5 rounded-[4px] bg-white hover:bg-gray-50 transition-colors"
+            className="flex items-center gap-1 text-[13px] font-medium text-[var(--color-link)] border border-[#DEE2E6] px-3 py-1.5 rounded-[4px] bg-white hover:bg-gray-50 transition-colors"
           >
             Zu den Last Minute Flug-Deals
             <Plane size={14} className="rotate-45" />
@@ -106,7 +106,7 @@ export default function FlightsDeals() {
           {flightDeals.map((deal, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-[4px] overflow-hidden shadow-card border border-[#E0E0E0] flex flex-col cursor-pointer transition-transform hover:translate-y-[-2px]"
+              className="card-idealo overflow-hidden flex flex-col cursor-pointer transition-transform hover:translate-y-[-2px]"
             >
               <div className="relative h-[80px] w-full">
                 <img
@@ -114,7 +114,7 @@ export default function FlightsDeals() {
                   alt={deal.to}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute top-0 left-0 bg-[#F48221] text-white text-[10px] font-bold px-1 py-0.5 m-1 rounded-sm">
+                <div className="absolute top-0 left-0 bg-[#F17720] text-white text-[10px] font-bold px-1 py-0.5 m-1 rounded-[3px]">
                   {deal.discount}
                 </div>
                 <div className="absolute bottom-1 left-2 text-white text-[11px] font-medium drop-shadow-md">
@@ -138,7 +138,7 @@ export default function FlightsDeals() {
                     <span className="text-[11px] text-[#666666] line-through">
                       ab {deal.oldPrice}
                     </span>
-                    <span className="text-[16px] font-bold text-[#F48221]">
+                    <span className="text-[16px] font-bold text-[#F17720]">
                       ab {deal.currentPrice}
                     </span>
                   </div>
@@ -162,7 +162,7 @@ export default function FlightsDeals() {
               className="flex justify-between items-center py-2 px-3 bg-[#F1F3F5] rounded-[4px] border border-transparent hover:border-[#CED4DA] transition-colors group"
             >
               <div className="flex items-center gap-2">
-                <Plane size={14} className="text-[#666666] rotate-45 group-hover:text-[#0066C0]" />
+                <Plane size={14} className="text-[#666666] rotate-45 group-hover:text-[var(--color-link)]" />
                 <span className="text-[13px] text-[#212121] font-medium">{link.name}</span>
               </div>
               <div className="flex items-center gap-1">

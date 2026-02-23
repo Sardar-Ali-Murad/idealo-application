@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { Search, Heart, Bell, User, Menu, Leaf, X } from "lucide-react";
 
 const Header = () => {
@@ -21,14 +22,14 @@ const Header = () => {
   ];
 
   return (
-    <header className="w-full bg-[#354757] text-white">
+    <header className="w-full bg-[#20263E] text-white">
       {/* Top Vertical Bar */}
       <div className="mx-auto flex h-[32px] max-w-[1280px] items-center justify-between px-[12px]">
         <ul className="flex h-full list-none items-center p-0 m-0" role="menu">
           <li className="h-full" role="none">
-            <span className="flex h-full items-center px-[12px] text-[13px] font-medium text-white bg-[#4d5e6d] cursor-pointer">
-              Shopping
-            </span>
+<span className="flex h-full items-center px-[12px] text-[13px] font-medium text-white bg-white/10 cursor-pointer">
+                Shopping
+              </span>
           </li>
           <li className="relative h-full before:absolute before:left-0 before:top-1/4 before:h-1/2 before:w-[1px] before:bg-[#ffffff33]" role="none">
             <a
@@ -72,12 +73,14 @@ const Header = () => {
               <Menu size={24} className="text-white" />
               <span className="text-[10px] font-semibold uppercase mt-1 hidden md:block">Kategorien</span>
             </button>
-            <a href="/" className="block">
-              <div className="flex items-baseline">
-                <span className="text-[32px] font-bold tracking-tighter leading-none">idealo</span>
-                <span className="w-2.5 h-2.5 bg-[#F48221] rounded-full ml-1 mb-1"></span>
-              </div>
-            </a>
+              <Link href="/" className="block">
+                <div className="flex items-baseline">
+                  <span className="text-[32px] font-bold tracking-tighter leading-none">
+                    idealo
+                  </span>
+                  <span className="w-2.5 h-2.5 bg-[#F17720] rounded-full ml-1 mb-1" />
+                </div>
+              </Link>
           </div>
 
           {/* Search Bar */}
@@ -104,7 +107,7 @@ const Header = () => {
                   )}
                   <button
                     type="submit"
-                    className="p-2 text-[#354757]"
+                    className="p-2 text-[#20263E]"
                     aria-label="Suche starten"
                   >
                     <Search size={24} />
@@ -143,15 +146,19 @@ const Header = () => {
           </div>
 
           {/* Right Action Icons */}
-          <div className="flex items-center gap-4 lg:gap-6">
-            <a href="/wishlist" className="flex flex-col items-center justify-center group">
-              <Heart size={24} className="text-white group-hover:scale-110 transition-transform" />
-              <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Merkzettel</span>
-            </a>
-            <a href="/pricealerts" className="flex flex-col items-center justify-center group">
-              <Bell size={24} className="text-white group-hover:scale-110 transition-transform" />
-              <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Preiswecker</span>
-            </a>
+            <div className="flex items-center gap-4 lg:gap-6">
+              <Link href="/wishlist" className="flex flex-col items-center justify-center group">
+                <Heart size={24} className="text-white group-hover:scale-110 transition-transform" />
+                <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">
+                  Merkzettel
+                </span>
+              </Link>
+              <Link href="/pricealerts" className="flex flex-col items-center justify-center group">
+                <Bell size={24} className="text-white group-hover:scale-110 transition-transform" />
+                <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">
+                  Preiswecker
+                </span>
+              </Link>
             <button className="flex flex-col items-center justify-center group">
               <User size={24} className="text-white group-hover:scale-110 transition-transform" />
               <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Anmelden</span>

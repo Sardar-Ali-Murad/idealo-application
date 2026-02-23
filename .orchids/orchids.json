@@ -3,7 +3,8 @@
   "createdAt": 1771500317352,
   "version": "1.0",
   "startupCommands": [
-    "bun install; bun run dev"
+    "npm install; npm run dev"
   ],
-  "templateId": "nextjs"
+  "templateId": "any",
+  "detectedFramework": "nextjs"
 }

@@ -1,10 +1,10 @@
 import React from 'react';
-import { Check, Info, Award, Tag, Zap } from 'lucide-react';
+import { Check, Award, Tag } from 'lucide-react';
 
 const TransparencyTrust = () => {
   return (
-    <section className="bg-white py-[48px] border-t border-[#E0E0E0]">
-      <div className="container mx-auto px-[12px] max-w-[1280px]">
+        <section className="bg-white home-band border-t border-[#E0E0E0]">
+        <div className="container">
         {/* Header Title */}
         <h2 className="text-[20px] font-bold text-[#000000] text-center mb-[40px] leading-[1.25]">
           idealo – Die Nr. 1 im Preisvergleich
@@ -47,7 +47,7 @@ const TransparencyTrust = () => {
               Ausgezeichnet
             </h3>
             <p className="text-[14px] leading-[1.6] text-[#666666] max-w-[360px]">
-              Wir sind gut in dem, was wir tun, und gewinnen ständig Preise für unsere Zuverlässigkeit und unseren Service. Außerdem hat uns der TÜV Saarland als ersten Preisvergleich mit dem Siegel "geprüftes Vergleichsportal" für Transparenz, Aktualität, Datenschutz und Qualität ausgezeichnet (06/2024). Wir freuen uns sehr, dass der TÜV unsere Arbeit als Preisvergleich zertifiziert hat. Das ändert nichts daran, dass rund 700 Mitarbeitende aus fast 60 Nationen täglich daran arbeiten, dir ein einfaches, sorgenfreies und sicheres Einkaufen zu ermöglichen und idealo ständig zu verbessern.
+              Wir sind gut in dem, was wir tun, und gewinnen ständig Preise für unsere Zuverlässigkeit und unseren Service. Außerdem hat uns der TÜV Saarland als ersten Preisvergleich mit dem Siegel &quot;geprüftes Vergleichsportal&quot; für Transparenz, Aktualität, Datenschutz und Qualität ausgezeichnet (06/2024). Wir freuen uns sehr, dass der TÜV unsere Arbeit als Preisvergleich zertifiziert hat. Das ändert nichts daran, dass rund 700 Mitarbeitende aus fast 60 Nationen täglich daran arbeiten, dir ein einfaches, sorgenfreies und sicheres Einkaufen zu ermöglichen und idealo ständig zu verbessern.
             </p>
           </div>
         </div>
@@ -92,7 +92,7 @@ const TransparencyTrust = () => {
             </div>
             <a 
               href="#" 
-              className="text-[14px] text-[#0066C0] font-medium hover:underline mt-[8px] flex items-center gap-[4px]"
+              className="text-[14px] text-[var(--color-link)] font-medium hover:underline mt-[8px] flex items-center gap-[4px]"
             >
               Mehr Infos
             </a>

@@ -45,9 +45,9 @@ const RelatedCategories = () => {
     }
   ];
 
-  return (
-    <section className="bg-[#F8F9FA] py-8">
-      <div className="container mx-auto px-3 max-w-[1280px]">
+return (
+        <section className="bg-[var(--background)] home-band">
+          <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           
           <div className="lg:col-span-12 xl:col-span-8">
@@ -59,7 +59,7 @@ const RelatedCategories = () => {
                   <a 
                     key={idx} 
                     href={cat.link}
-                    className="flex items-center justify-between bg-white border border-[#E0E0E0] rounded-[4px] p-3 shadow-card hover:no-underline transition-shadow"
+                    className="flex items-center justify-between card-idealo p-3 hover:no-underline transition-shadow"
                   >
                     <span className="text-[14px] font-product-name text-[#212121] truncate pr-2">{cat.title}</span>
                     <div className="w-[60px] h-[60px] relative flex-shrink-0">
@@ -83,7 +83,7 @@ const RelatedCategories = () => {
                 {products.map((prod, idx) => (
                   <div 
                     key={idx} 
-                    className="bg-white border border-[#E0E0E0] rounded-[4px] p-3 shadow-card flex flex-col relative group"
+                    className="card-idealo p-3 flex flex-col relative group"
                   >
                     <button 
                       className="absolute top-2 right-2 z-10 p-1 text-[#666666] hover:text-[#212121]"
@@ -134,7 +134,7 @@ const RelatedCategories = () => {
                   className="object-cover"
                 />
               <div className="absolute inset-0 bg-black/10 flex flex-col justify-end p-8">
-                <div className="bg-[#0066C0] text-white inline-block px-4 py-2 text-[24px] font-bold transform -rotate-2 w-fit mb-4">
+                <div className="bg-[var(--color-link)] text-white inline-block px-4 py-2 text-[24px] font-bold transform -rotate-2 w-fit mb-4">
                   AB AUF DIE PISTE!
                 </div>
               </div>
