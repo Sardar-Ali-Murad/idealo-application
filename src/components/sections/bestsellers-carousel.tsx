@@ -175,26 +175,8 @@ return (
   );
 };
 
-export default BestsellersCarousel;import React from 'react';
-import Image from 'next/image';
-import { Star, Heart } from 'lucide-react';
+export default BestsellersCarousel;
 
-interface Product {
-  id: string;
-  name: string;
-  category: string;
-  image: string;
-  price: string;
-  rating?: string;
-  reviews?: number;
-  note?: string;
-  isBestseller?: boolean;
-  extraIcon?: string;
-}
-
-const PRODUCTS: Product[] = [
-  {
-    id: '1',
     name: 'Apple iPhone 17',
     category: 'in 5G Handy',
     image: 'https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/c4edb08b-0b16-4a29-bec7-c89ea14040c9-idealo-de/assets/images/new-balance-530-14.jpg', // Using closest available image from assets as indicated by naming logic in prompt if names don't match exactly
