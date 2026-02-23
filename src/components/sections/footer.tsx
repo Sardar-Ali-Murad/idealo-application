@@ -180,7 +180,7 @@ const Footer = () => {
 
       {/* Bottom legal row */}
       <div className="border-t border-white/10">
-        <div className="container mx-auto max-w-[1280px] px-3 py-5">
+        <div className="container py-5">
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12px] text-white/70">
             <a href="#" className="hover:text-white transition-colors">Imprint</a>
             <a href="#" className="hover:text-white transition-colors">Privacy</a>
