@@ -135,10 +135,10 @@ return (
               </div>
               
               {/* Manual Nav controls (Desktop) - Not strictly functional for this teaser clone but visual representation */}
-              <button aria-label="Zurück" className="absolute -left-4 top-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-[#E0E0E0] rounded-full hidden lg:flex items-center justify-center shadow-md z-20 text-[#212121] hover:bg-gray-50 opacity-0 group-hover:opacity-100 transition-opacity">
-                <ChevronLeft size={20} />
-              </button>
-              <button aria-label="Weiter" className="absolute -right-4 top-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-[#E0E0E0] rounded-full hidden lg:flex items-center justify-center shadow-md z-20 text-[#212121] hover:bg-gray-50 opacity-0 group-hover:opacity-100 transition-opacity">
+                <button aria-label="Zurück" className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-[#DEE2E6] rounded-full hidden lg:flex items-center justify-center shadow-md z-20 text-[#212121] hover:bg-[#F1F3F5] opacity-0 group-hover:opacity-100 transition-opacity">
+                  <ChevronLeft size={20} />
+                </button>
+                <button aria-label="Weiter" className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-[#DEE2E6] rounded-full hidden lg:flex items-center justify-center shadow-md z-20 text-[#212121] hover:bg-[#F1F3F5] opacity-0 group-hover:opacity-100 transition-opacity">
                 <ChevronRight size={20} />
               </button>
             </div>
