@@ -69,31 +69,19 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="container mx-auto max-w-[1280px] px-3 py-10">
-        {/* Desktop/tablet: multi column */}
-        <div className="hidden md:grid grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-8">
-          {/* Left column: idealo + links */}
-          <div>
-            <div className="text-[20px] font-bold tracking-tight mb-4">idealo</div>
-            <ul className="space-y-2">
-              {columns[0].links.map((l) => (
-                <li key={l.label}>
-                  <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
-                    {l.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Middle: Travel + Customer Service */}
-          <div className="space-y-8">
+        <div className="container py-10">
+          {/* Desktop/tablet: multi column */}
+          <div className="hidden md:grid grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-8">
+            {/* Left column: idealo + links */}
             <div>
-              <div className="text-[14px] font-bold mb-3">Travel</div>
+              <div className="text-[20px] font-bold tracking-tight mb-4">idealo</div>
               <ul className="space-y-2">
-                {columns[1].links.map((l) => (
+                {left.links.map((l) => (
                   <li key={l.label}>
-                    <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
+                    <a
+                      className="text-[13px] text-white/80 hover:text-white hover:underline"
+                      href={l.href}
+                    >
                       {l.label}
                     </a>
                   </li>
@@ -101,74 +89,94 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div>
-              <div className="text-[14px] font-bold mb-3">Customer Service</div>
-              <ul className="space-y-2">
-                {columns[2].links.map((l) => (
-                  <li key={l.label}>
-                    <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
-                      {l.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Right: Business */}
-          <div>
-            <div className="text-[14px] font-bold mb-3">Business</div>
-            <ul className="space-y-2">
-              {columns[3].links.map((l) => (
-                <li key={l.label}>
-                  <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
-                    {l.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Follow us */}
-          <div>
-            <div className="text-[14px] font-bold mb-3">Follow us</div>
-            <ul className="space-y-2">
-              {columns[4].links.map((l) => (
-                <li key={l.label}>
-                  <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
-                    {l.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-
-        {/* Mobile: stacked accordion */}
-        <div className="md:hidden">
-          <div className="text-[20px] font-bold tracking-tight mb-4">idealo</div>
-          <Accordion type="single" collapsible className="w-full">
-            {columns.map((col) => (
-              <AccordionItem key={col.title} value={col.title} className="border-white/10">
-                <AccordionTrigger className="text-left text-[14px] font-bold text-white hover:no-underline">
-                  {col.title}
-                </AccordionTrigger>
-                <AccordionContent>
-                  <ul className="space-y-2 pb-2">
+            {/* Middle: Travel + Customer Service */}
+            <div className="space-y-8">
+              {middle.map((col) => (
+                <div key={col.title}>
+                  <div className="text-[14px] font-bold mb-3">{col.title}</div>
+                  <ul className="space-y-2">
                     {col.links.map((l) => (
                       <li key={l.label}>
-                        <a className="text-[13px] text-white/80 hover:text-white hover:underline" href={l.href}>
+                        <a
+                          className="text-[13px] text-white/80 hover:text-white hover:underline"
+                          href={l.href}
+                        >
                           {l.label}
                         </a>
                       </li>
                     ))}
                   </ul>
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
+                </div>
+              ))}
+            </div>
+
+            {/* Right: Business */}
+            <div>
+              <div className="text-[14px] font-bold mb-3">{right.title}</div>
+              <ul className="space-y-2">
+                {right.links.map((l) => (
+                  <li key={l.label}>
+                    <a
+                      className="text-[13px] text-white/80 hover:text-white hover:underline"
+                      href={l.href}
+                    >
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Follow us */}
+            <div>
+              <div className="text-[14px] font-bold mb-3">{follow.title}</div>
+              <ul className="space-y-2">
+                {follow.links.map((l) => (
+                  <li key={l.label}>
+                    <a
+                      className="text-[13px] text-white/80 hover:text-white hover:underline"
+                      href={l.href}
+                    >
+                      {l.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Mobile: stacked accordion */}
+          <div className="md:hidden">
+            <div className="text-[20px] font-bold tracking-tight mb-4">idealo</div>
+            <Accordion type="single" collapsible className="w-full">
+              {mobileColumns.map((col) => (
+                <AccordionItem
+                  key={col.title}
+                  value={col.title}
+                  className="border-white/10"
+                >
+                  <AccordionTrigger className="text-left text-[14px] font-bold text-white hover:no-underline">
+                    {col.title}
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <ul className="space-y-2 pb-2">
+                      {col.links.map((l) => (
+                        <li key={l.label}>
+                          <a
+                            className="text-[13px] text-white/80 hover:text-white hover:underline"
+                            href={l.href}
+                          >
+                            {l.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
         </div>
-      </div>
 
       {/* Bottom legal row */}
       <div className="border-t border-white/10">
