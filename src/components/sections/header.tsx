@@ -146,15 +146,19 @@ const Header = () => {
           </div>
 
           {/* Right Action Icons */}
-          <div className="flex items-center gap-4 lg:gap-6">
-            <a href="/wishlist" className="flex flex-col items-center justify-center group">
-              <Heart size={24} className="text-white group-hover:scale-110 transition-transform" />
-              <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Merkzettel</span>
-            </a>
-            <a href="/pricealerts" className="flex flex-col items-center justify-center group">
-              <Bell size={24} className="text-white group-hover:scale-110 transition-transform" />
-              <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Preiswecker</span>
-            </a>
+            <div className="flex items-center gap-4 lg:gap-6">
+              <Link href="/wishlist" className="flex flex-col items-center justify-center group">
+                <Heart size={24} className="text-white group-hover:scale-110 transition-transform" />
+                <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">
+                  Merkzettel
+                </span>
+              </Link>
+              <Link href="/pricealerts" className="flex flex-col items-center justify-center group">
+                <Bell size={24} className="text-white group-hover:scale-110 transition-transform" />
+                <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">
+                  Preiswecker
+                </span>
+              </Link>
             <button className="flex flex-col items-center justify-center group">
               <User size={24} className="text-white group-hover:scale-110 transition-transform" />
               <span className="text-[10px] font-semibold uppercase mt-1 hidden lg:block">Anmelden</span>
