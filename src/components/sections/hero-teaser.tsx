@@ -128,7 +128,6 @@ export default function HeroTeaser() {
                           <div className="flex items-center">
                             {Array.from({ length: 5 }).map((_, i) => (
                               <Star
-                                // eslint-disable-next-line react/no-array-index-key
                                 key={i}
                                 size={12}
                                 fill={
