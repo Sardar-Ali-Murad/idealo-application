@@ -4,29 +4,30 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@theme {
-  /* idealo-like base surfaces */
-  --color-background: #F6F6F6;
-  --color-foreground: #212121;
+  @theme {
+    /* idealo-like base surfaces */
+    --color-background: #F6F6F6;
+    --color-foreground: #212121;
 
-  --color-card: #FFFFFF;
-  --color-card-foreground: #212121;
+    --color-card: #FFFFFF;
+    --color-card-foreground: #212121;
 
-  --color-popover: #FFFFFF;
-  --color-popover-foreground: #212121;
+    --color-popover: #FFFFFF;
+    --color-popover-foreground: #212121;
 
-  /* idealo-ish brand */
-  --color-primary: #20263E;
-  --color-primary-foreground: #FFFFFF;
+    /* idealo-ish brand */
+    --color-primary: #20263E;
+    --color-primary-foreground: #FFFFFF;
 
-  --color-secondary: #F17720;
-  --color-secondary-foreground: #FFFFFF;
+    --color-secondary: #F17720;
+    --color-secondary-foreground: #FFFFFF;
 
-  --color-muted: #F1F3F5;
-  --color-muted-foreground: #666666;
+    --color-muted: #F1F3F5;
+    --color-muted-foreground: #666666;
 
-  --color-accent: #0474BA;
-  --color-accent-foreground: #FFFFFF;
+    --color-accent: #0066C0;
+    --color-accent-foreground: #FFFFFF;
+
 
   --color-destructive: #D32F2F;
   --color-destructive-foreground: #FFFFFF;
