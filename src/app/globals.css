@@ -131,33 +131,41 @@
     border-color: var(--border);
   }
 
-  html {
-    font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
-  }
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
 
-  body {
-    background-color: var(--background);
-    color: var(--foreground);
-    font-family: var(--font-sans);
-    font-weight: 400;
-    line-height: 1.45;
-    letter-spacing: 0;
-  }
+    body {
+      background-color: var(--background);
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.5;
+      letter-spacing: 0;
+    }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
-    color: #111111;
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-  }
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      color: #111111;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
 
-  h2 {
-    font-size: 20px;
-    margin-bottom: 1rem;
-  }
+    h2 {
+      font-size: 20px;
+      margin-bottom: 1rem;
+    }
+
+    /* avoid unexpected horizontal scroll from full-bleed components */
+    html,
+    body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
 
   a {
     color: var(--color-link);
