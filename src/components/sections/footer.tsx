@@ -62,7 +62,7 @@ const Footer = () => {
     <footer className="w-full bg-[#0A3761] text-white">
       {/* CTA line (idealo-style) */}
       <div className="border-b border-white/10">
-        <div className="container mx-auto max-w-[1280px] px-3 py-4">
+        <div className="container py-4">
           <p className="text-center text-[13px] leading-[1.4] text-white/90">
             Bring the idealo price comparison to your smartphone!
           </p>
