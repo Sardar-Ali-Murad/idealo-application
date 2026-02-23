@@ -19,8 +19,8 @@ export default function Home() {
         <CategoryBar />
       </div>
 
-      {/* Main content with bottom padding for mobile nav */}
-      <main className="pb-16 md:pb-0">
+        {/* Main content with bottom padding for mobile nav */}
+        <main className="pb-16 md:pb-0 overflow-x-hidden">
         <HeroTeaser />
         <NewsletterCTA />
         <BestsellersCarousel />
