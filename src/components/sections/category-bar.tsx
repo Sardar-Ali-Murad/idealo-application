@@ -86,32 +86,7 @@ const CategoryBar: React.FC = () => {
   );
 };
 
-export default CategoryBar;"use client";
-
-import React from 'react';
-import { 
-  Percent, 
-  Smartphone, 
-  Dumbbell, 
-  Baby, 
-  Home, 
-  UtensilsCrossed, 
-  Gamepad2, 
-  Stethoscope, 
-  Car, 
-  Shirt, 
-  PawPrint, 
-  Plane,
-  ChevronLeft,
-  ChevronRight
-} from 'lucide-react';
-
-/**
- * CategoryBar component implementing a horizontal swipeable-style navigation bar
- * closely following the provided HTML structure and computed styles.
- */
-const CategoryBar: React.FC = () => {
-  const categories = [
+  export default CategoryBar;
     { title: "Deals", icon: <Percent size={24} className="text-[#F17720]" />, href: "https://www.idealo.de/preisvergleich/deals", isDeals: true },
     { title: "Elektroartikel", icon: <Smartphone size={24} />, href: "https://www.idealo.de/preisvergleich/SubProductCategory/30311.html" },
     { title: "Sport & Outdoor", icon: <Dumbbell size={24} />, href: "https://www.idealo.de/preisvergleich/SubProductCategory/3626.html" },
