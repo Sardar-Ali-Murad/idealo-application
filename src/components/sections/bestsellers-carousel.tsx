@@ -142,7 +142,6 @@ export default function BestsellersCarousel() {
                       <div className="flex mr-1">
                         {Array.from({ length: 5 }).map((_, i) => (
                           <Star
-                            // eslint-disable-next-line react/no-array-index-key
                             key={i}
                             className={`w-2.5 h-2.5 ${i < 4 ? "fill-[#666666] text-[#666666]" : "text-[#E0E0E0] fill-[#E0E0E0]"}`}
                           />
