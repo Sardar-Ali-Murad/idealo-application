@@ -190,21 +190,27 @@
   }
 
   /* idealo-like section rhythm helpers */
-  .home-band {
-    padding-block: 32px;
-  }
-
-  @media (min-width: 768px) {
     .home-band {
-      padding-block: 40px;
+      padding-block: 24px;
     }
-  }
 
-  @media (min-width: 1024px) {
-    .home-band {
-      padding-block: 48px;
+    @media (min-width: 768px) {
+      .home-band {
+        padding-block: 32px;
+      }
     }
-  }
+
+    @media (min-width: 1024px) {
+      .home-band {
+        padding-block: 40px;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .home-band {
+        padding-block: 48px;
+      }
+    }
 
   .font-product-name {
     font-size: 14px;
